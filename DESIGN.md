@@ -73,7 +73,7 @@ To rebuild the UI **from scratch in a new project**, follow sections 2–17.
 | `data/Valve/Butterfly Valve Data Set/4020B / 4022B / 4023B BFV NEW CODEING *.xlsx` | XLSX | ~2.5 MB each (3 files) | Butterfly per-series enrichment |
 | `data/Actuator/Pneumatic Actuator/Rack & Pinion Data Sheet Structure new.xlsx` | XLSX | 0.6 MB | R&P actuator catalog |
 | `data/Actuator/Pneumatic Actuator/Scotch Yoke Actuator Data Sheet Structure - 08.12.2025.xlsx` | XLSX | 0.3 MB | Scotch Yoke actuator catalog |
-| `data/Actuator/Electrical Actuator/Electrical Actuator Rotory Data Sheet Structure - 09.12.2025.xlsx` | XLSX | 36 KB | Electrical rotary actuator catalog |
+| `data/Actuator/Electrical Actuator/Electrical Actuator Rotory Data Sheet Structure - R5 13.11.2026.xlsx` | XLSX | 54 KB | Electrical rotary actuator catalog |
 | `data/Accessories/Dashboard accessories.xlsx` | XLSX | 55 KB | Accessories dashboard (14 families) |
 
 ### 2.3 Distribution / launch files

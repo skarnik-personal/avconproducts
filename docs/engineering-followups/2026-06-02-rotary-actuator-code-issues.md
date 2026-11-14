@@ -1,7 +1,12 @@
 # Engineering follow-up: Electrical Rotary actuator code issues
 
 **Date:** 2026-06-02
-**Source of truth:** `data/Actuator/Electrical Actuator/Electrical Actuator Rotory Data Sheet Structure - 09.12.2025.xlsx`
+**Status (2026-11-13):** items 1 and 2 below were recoded in R5
+(`Electrical Actuator Rotory Data Sheet Structure - R5 13.11.2026.xlsx`).
+`E021GN01` / `E021GJ01` are now uniquely `EA-21/D`; `E021GN02` and `E021GX02`
+exist as `EA-21/E`. New H-series code collisions replaced these — see
+`2026-11-13-electrical-rotary-r5.md`.
+**Source of truth (at write time):** `data/Actuator/Electrical Actuator/Electrical Actuator Rotory Data Sheet Structure - 09.12.2025.xlsx`
 **Corrected reference:** `Actuator.xlsx` (kept in this folder) — a combined working file that holds the corrected/missing codes.
 
 Found while cell-reviewing `Actuator.xlsx` before retiring it. These are defects in

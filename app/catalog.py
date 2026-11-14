@@ -1019,12 +1019,15 @@ ELECTRICAL_ROTARY = ValveTypeConfig(
     primary_label="Code", primary_col=1,
     secondary_label="Model", secondary_col=5,
     show_bto_fos=False,
-    # All other catalog fields (Type, Body Material, Enclosure, Application,
-    # Certification) have exactly 1 distinct value across all 96 rows, so
-    # they're omitted from the cascade — they appear in the detail table only.
+    # R5 (13.11.2026): 175 rows. Enclosure (col 13) now has GP IP 56 vs
+    # Weatherproof IP 65/67, so Model+Voltage is no longer unique (26 colliding
+    # groups). Enclosure is the third cascade field. Variant (col 18) is in
+    # details only — Model suffix /D /E /L2 already encodes it.
+    # See docs/engineering-followups/2026-11-13-electrical-rotary-r5.md.
     cascade=[
-        ("model",   5, "Model"),
-        ("voltage", 6, "Voltage"),
+        ("model",     5, "Model"),
+        ("voltage",   6, "Voltage"),
+        ("enclosure", 13, "Enclosure"),
     ],
     detail_columns=[
         (1, "Code"), (2, "Actuator"), (3, "Make"), (4, "Type"), (5, "Model"),
@@ -1033,15 +1036,10 @@ ELECTRICAL_ROTARY = ValveTypeConfig(
         (11, "Power Consumption (W)"), (12, "Open-to-Close Time (s)"),
         (13, "Enclosure Protection"), (14, "Actuator Orientation"),
         (15, "Application"), (16, "Painting"), (17, "Certification"),
+        (18, "Variant"),
         (21, "Shaft Female"), (22, "PCD"),
         (23, "Torque (N·m)"), (24, "Weight (kg)"),
     ],
-    # NOTE: Actuator.xlsx's 'Working' sheet contains 2 codes not in this catalog
-    # (E021GN02, E021GX02 = EA-21/E "with Potentiometer" @ 110 VAC 50/60 Hz). They
-    # were NOT folded in: E021GN02 collides with E021GN01 on Model+Voltage (the
-    # only cascade fields), and the source is a combined working template whose
-    # columns don't map cleanly to this catalog. If these variants are needed,
-    # add them to the authoritative datasheet with a distinguishing attribute.
 )
 
 

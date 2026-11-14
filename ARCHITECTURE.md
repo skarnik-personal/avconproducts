@@ -40,7 +40,7 @@ Product Code Finder/
 │   ├── Actuator/
 │   │   ├── Actuator.xlsx                    # (legacy aggregate — unused by code)
 │   │   ├── Electrical Actuator/
-│   │   │   └── Electrical Actuator Rotory Data Sheet Structure - 09.12.2025.xlsx
+│   │   │   └── Electrical Actuator Rotory Data Sheet Structure - R5 13.11.2026.xlsx
 │   │   └── Pneumatic Actuator/
 │   │       ├── Rack & Pinion Data Sheet Structure new.xlsx
 │   │       └── Scotch Yoke Actuator Data Sheet Structure - 08.12.2025.xlsx
@@ -122,7 +122,7 @@ class ValveTypeConfig:
 - `BUTTERFLY_VALVE` (key=`butterfly`, 43,200 rows)
 - `PNEUMATIC_RACK_PINION` (key=`pneumatic_rp`, 1,620 rows)
 - `PNEUMATIC_SCOTCH_YOKE` (key=`pneumatic_sy`, 481 rows)
-- `ELECTRICAL_ROTARY` (key=`electrical_rotary`, 96 rows)
+- `ELECTRICAL_ROTARY` (key=`electrical_rotary`, 175 rows)
 
 #### `Catalog.__init__` — loads one product family at startup
 
